@@ -1,4 +1,7 @@
 .env
+# DB dumps carry userprofile passwords, API keys and permanent tokens - never commit
+*_dump*.sql
+profile_dump_*.sql
 .idea/
 /data
 intermine_builder/alliancemine.*.properties
